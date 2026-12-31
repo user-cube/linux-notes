@@ -1,8 +1,10 @@
 # Linux Notes
 
-Personal study notes on Linux concepts, commands, and system administration, built with [Quartz v5](https://quartz.jzhao.xyz/).
+> [!IMPORTANT]
+> **These notes have moved to [notes.ruicoelho.dev/linux](https://notes.ruicoelho.dev/linux/).**
+> This repository is no longer updated. The notes are now in [user-cube/notes](https://github.com/user-cube/notes): to report a mistake or suggest a change, use that repository.
 
-Published at: [linux-notes.ruicoelho.dev](https://linux-notes.ruicoelho.dev)
+Personal study notes on Linux concepts, commands, and system administration, built with [Quartz v5](https://quartz.jzhao.xyz/).
 
 ---
 
